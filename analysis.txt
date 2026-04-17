@@ -1,0 +1,1 @@
+Q5.1: Branch checkout updates HEAD, reads target commit, updates working directory and index. Complexity arises from handling conflicts and uncommitted changes.
