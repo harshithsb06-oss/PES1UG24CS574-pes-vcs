@@ -1,4 +1,4 @@
-// object.c — Content-addressable object store
+// objet.c — Content-addressable object store
 
 #include "pes.h"
 #include <stdio.h>
