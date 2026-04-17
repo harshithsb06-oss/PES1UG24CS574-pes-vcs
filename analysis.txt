@@ -1,3 +1,4 @@
 Q5.1: Branch checkout updates HEAD, reads target commit, updates working directory and index. Complexity arises from handling conflicts and uncommitted changes.
 Q5.2: Dirty working directory detected by comparing file metadata and hashes between working directory and index. Conflicts arise if tracked files differ.
 Q5.3: Detached HEAD means commits are not on any branch. New commits may become unreachable but can be recovered using commit hash or reflog.
+Phase 5 complete: Covered branching, checkout behavior, and HEAD states.
