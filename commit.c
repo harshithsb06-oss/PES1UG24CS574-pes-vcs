@@ -229,3 +229,4 @@ int commit_create(const char *message, ObjectID *commit_id_out) {
 // handle parent commit
 // author and metadata
 // write commit object
+// update HEAD reference
