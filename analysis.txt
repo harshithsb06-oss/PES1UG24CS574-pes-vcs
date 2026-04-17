@@ -3,3 +3,4 @@ Q5.2: Dirty working directory detected by comparing file metadata and hashes bet
 Q5.3: Detached HEAD means commits are not on any branch. New commits may become unreachable but can be recovered using commit hash or reflog.
 Phase 5 complete: Covered branching, checkout behavior, and HEAD states.
 Q6.1: Use graph traversal from branch heads to mark reachable objects. Unreachable objects can be deleted. Use hash set for tracking visited nodes.
+Q6.2: Concurrent GC is dangerous because it may delete objects being written by a commit. This creates race conditions and data loss.
