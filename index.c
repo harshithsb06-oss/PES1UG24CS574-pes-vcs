@@ -8,7 +8,7 @@
 //   100644 a1b2c3d4e5f6...  1699900000 42 README.md
 //   100644 f7e8d9c0b1a2...  1699900100 128 src/main.c
 //
-// This is intentionally a simple text format. No magic numbers, no
+// This. is intentionally a simple text format. No magic numbers, no
 // binary parsing. The focus is on the staging area CONCEPT (tracking
 // what will go into the next commit) and ATOMIC WRITES (temp+rename).
 //
