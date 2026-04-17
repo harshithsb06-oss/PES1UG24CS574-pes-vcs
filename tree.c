@@ -1,4 +1,4 @@
-// tree.c  Tree object serialization and construction
+// .tree.c  Tree object serialization and construction
 //
 // Binary tree format (per entry, concatenated with no separators):
 //   "<mode-as-ascii-octal> <name>\0<32-byte-binary-hash>"
