@@ -254,3 +254,4 @@ int index_add(Index *index, const char *path) {
 }
 // init index load
 // parse index entries
+// index save logic
