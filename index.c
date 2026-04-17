@@ -256,3 +256,4 @@ int index_add(Index *index, const char *path) {
 // parse index entries
 // index save logic
 // index add logic
+// final index integration
